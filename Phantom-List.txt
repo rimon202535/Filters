@@ -1,5 +1,5 @@
 ! Title: RK's Phantom List
-! Version: 2026-12-29
+! Version: 2026-12-30
 ! Description: Phantom List — Blocks annoying web elements and reclaims lost screen real estate!
 ! Homepage: https://rimon202535.github.io/Filters
 ! License: MIT
@@ -16817,8 +16817,11 @@ zdnet.com#@#.share-bar-wrapper
 ! ====================================================================
 ! Start of YouTube Relaxed Layout ~ RiMoN
 ! ====================================================================
+! ====================================================================
+! YouTube Relaxed Layout Overrides (Updated & Finalized)
+! ====================================================================
 ! --- www.youtube.com ---
-youtube.com###masthead-container:style(position: sticky !important; transition: none !important; transform: none !important;)
+youtube.com###masthead-container:style(transition: none !important; transform: none !important;)
 youtube.com###header.ytd-c4-tabbed-header-renderer:style(position: relative !important; left: auto !important; transform: none !important;)
 youtube.com###header.ytd-tabbed-page-header:style(position: relative !important; left: auto !important; transform: none !important;)
 youtube.com##ytd-playlist-header-renderer:style(position: relative !important; left: auto !important;)
@@ -16828,14 +16831,17 @@ youtube.com##ytd-two-column-browse-results-renderer[page-subtype="history"] #sec
 youtube.com##ytd-mini-guide-renderer.ytd-app:style(position: relative !important;)
 youtube.com##app-drawer[opened=""][persistent=""]:style(position: relative !important;)
 youtube.com##tp-yt-app-drawer:style(position: relative !important; bottom: auto !important;)
+
 ! --- m.youtube.com ---
 m.youtube.com###filter-chip-bar:style(position: sticky !important; top: auto !important;)
 m.youtube.com###header-bar:style(position: sticky !important; top: 0 !important;)
 m.youtube.com##.mobile-topbar-header-background:style(position: relative !important; top: auto !important;)
 m.youtube.com##.related-items-container:style(position: relative !important;)
+
 ! --- music.youtube.com ---
 music.youtube.com##[slot="nav-bar"]:style(position: sticky !important; top: 0 !important;)
 music.youtube.com###primary:style(position: relative !important; top: auto !important;)
+
 ! --- studio.youtube.com ---
 studio.youtube.com##ytcp-feature-discovery-callout:style(position: relative !important;)
 studio.youtube.com###main:style(overflow: auto !important;)
