@@ -1,0 +1,457 @@
+! Title: RK’s ZeroVoid List
+! Version: 2026-12-30
+! Description: Looking For.............
+! Homepage: https://rimon202535.github.io/Filters
+! Expires: 7 days 
+! Note: Brewed with Coffee, Chaos & Cosmic Coincidence ✨
+!
+!
+!
+||google.com/search?*udm=50*$xhr,removeparam=udm
+||www.google.com/async/folif*$xhr,removeparam=folif
+||www.google.com/async/*$xhr,method=POST,domain=www.google.com
+||google.com/_/LabsTail/Viewability*$xhr,domain=www.google.com
+||www.google.com/xjs/_/js/*ai-mode*$script,domain=www.google.com
+www.google.com##div[data-attrid="AIOverview"]
+www.google.com##div:has(> div[data-attrid^="AIOverview"])
+www.google.com##.Mz1VWc
+www.google.com##div[jsname="ZLxsqf"]
+www.google.com##div[jscontroller="uYw0xf"]
+www.google.com##.cyRkcf:style(display: none !important)
+www.google.com##.LLcQ9d:style(display: none !important)
+www.google.com##a[href*="udm=50"]:style(display: none !important)
+www.google.com##[aria-label*="AI Overview"]:style(display: none !important)
+www.google.com##div[role="tab"]:has-text(/AI Mode/i):style(display: none !important)
+www.google.com##+js(nowoif)
+www.google.com##+js(nano-stb, , 0.01)
+www.google.com##+js(set-constant, _b, undefined)
+www.google.com##.ULSxyf:style(display: block !important)
+www.google.com##.MjjYud:style(display: block !important)
+www.google.com##.U8v51e:style(display: none !important)
+www.google.com##.u60jwe:style(display: none !important)
+www.google.com##.adDDi.UjLRDc:upward(g-section-with-header)
+!===============================================================
+||airtable.com/embed*$third-party,frame,redirect=click2load.html
+||anchor.fm/$third-party,frame,redirect=click2load.html
+||anchor.fm/embed/$third-party,frame,redirect=click2load.html
+||art19.com/shows/$third-party,frame,redirect=click2load.html
+||bandcamp.com/EmbeddedPlayer/$third-party,frame,redirect=click2load.html
+||blueskyweb.xyz/embed^$third-party,frame,redirect=click2load.html
+||bsky.app/embed^$third-party,frame,redirect=click2load.html
+||buzzsprout.com/$third-party,frame,redirect=click2load.html
+||canva.com/design/embed^$third-party,frame,redirect=click2load.html
+||cdn.embedly.com/widgets/$third-party,frame,redirect=click2load.html
+||checkout.shopify.com/$third-party,frame,redirect=click2load.html
+||codepen.io/*/embed/$third-party,frame,redirect=click2load.html,domain=~theodinproject.com
+||codepen.io/hubspot/embed/$third-party,frame,redirect=click2load.html,domain=~theodinproject.com
+||dailymotion.com/embed^$third-party,frame,redirect=click2load.html
+||dexscreener.com/$third-party,frame,redirect=click2load.html
+||discuss.privacyguides.net/embed/$third-party,frame,redirect=click2load.html
+||docs.google.com/$third-party,frame,redirect=click2load.html
+||docs.google.com/document/d/e/$third-party,frame,redirect=click2load.html
+||docs.google.com/forms/$third-party,frame,redirect=click2load.html
+||docs.google.com/presentation/d/e/$third-party,frame,redirect=click2load.html
+||docs.google.com/spreadsheets/$third-party,frame,redirect=click2load.html
+||docs.google.com/viewer*$third-party,frame,redirect=click2load.html
+||docs.microsoft.com/powerbi/embed*$third-party,frame,redirect=click2load.html
+||drive.google.com/file/$third-party,frame,redirect=click2load.html
+||dzen.ru/embed*$third-party,frame,redirect=click2load.html
+||embed.acast.com/$third-party,frame,redirect=click2load.html
+||embed.bsky.app^$third-party,frame,redirect=click2load.html
+||embed.documentcloud.org/$third-party,frame,redirect=click2load.html
+||embed.music.apple.com/$third-party,frame,redirect=click2load.html
+||embed.podcasts.apple.com/$third-party,frame,redirect=click2load.html
+||embed.spotify.com/$third-party,frame,redirect=click2load.html
+||embed.ted.com/$third-party,frame,redirect=click2load.html
+||embed.tiktok.com^$third-party,frame,redirect=click2load.html
+||embed.typeform.com/$third-party,frame,redirect=click2load.html
+||facebook.com/plugins/post.php^$third-party,frame,redirect=click2load.html
+||facebook.com/plugins/video.php^$third-party,frame,redirect=click2load.html
+||giphy.com/embed^$third-party,frame,redirect=click2load.html
+||glitch.com/embed/$third-party,frame,redirect=click2load.html
+||google.com/maps/embed$third-party,frame,redirect=click2load.html
+||html5-player.libsyn.com/embed/$third-party,frame,redirect=click2load.html
+||iframe.videodelivery.net/$third-party,frame,redirect=click2load.html
+||infosec.exchange/$third-party,frame,redirect=click2load.html
+||instagram.com/p/^$third-party,frame,redirect=click2load.html
+||instagram.com/reel/^$third-party,frame,redirect=click2load.html
+||instaread.co/player?$third-party,frame,redirect=click2load.html
+||issuu.com/embed^$third-party,frame,redirect=click2load.html
+||kick.com/embed^$third-party,frame,redirect=click2load.html
+||loom.com/embed/$third-party,frame,redirect=click2load.html
+||mail.ru/video/embed/$third-party,frame,redirect=click2load.html
+||maps.google.com/maps/embed*$third-party,frame,redirect=click2load.html
+||medium.com/media^$third-party,frame,redirect=click2load.html
+||mixcloud.com/widget/$third-party,frame,redirect=click2load.html
+||notion.so/embed^$third-party,frame,redirect=click2load.html
+||ok.ru/videoembed^$third-party,frame,redirect=click2load.html
+||onedrive.live.com/embed^$third-party,frame,redirect=click2load.html
+||open.spotify.com/embed/$third-party,frame,redirect=click2load.html
+||open.spotify.com/embed-podcast/$third-party,frame,redirect=click2load.html
+||patreon.com/embed^$third-party,frame,redirect=click2load.html
+||player.8tracks.com/$third-party,frame,redirect=click2load.html
+||player.acast.com/$third-party,frame,redirect=click2load.html
+||player.anchor.fm/$third-party,frame,redirect=click2load.html
+||player.blubrry.com/$third-party,frame,redirect=click2load.html
+||player.captivate.fm^$third-party,frame,redirect=click2load.html
+||player.castbox.fm/$third-party,frame,redirect=click2load.html
+||player.descript.com/$third-party,frame,redirect=click2load.html
+||player.hotmart.com/$third-party,frame,redirect=click2load.html
+||player.hubhopper.com/$third-party,frame,redirect=click2load.html
+||player.megaphone.fm/$third-party,frame,redirect=click2load.html
+||player.mixcloud.com/$third-party,frame,redirect=click2load.html
+||player.radio.com/$third-party,frame,redirect=click2load.html
+||player.radio.net/$third-party,frame,redirect=click2load.html
+||player.simplecast.com^$third-party,frame,redirect=click2load.html
+||player.soundcloud.com/$third-party,frame,redirect=click2load.html
+||player.sounder.fm/$third-party,frame,redirect=click2load.html
+||player.stitcher.com/$third-party,frame,redirect=click2load.html
+||player.twitch.tv/$third-party,frame,redirect=click2load.html,domain=~thebluealliance.com
+||player.vimeo.com/video^$third-party,frame,redirect=click2load.html,domain=~bing.com|~google.com|~duckduckgo.com|~openai.com|~video.search.yahoo.com|~window-swap.com
+||playlist.megaphone.fm/$third-party,frame,redirect=click2load.html
+||podbean.com/player-v2/$third-party,frame,redirect=click2load.html
+||podomatic.com/$third-party,frame,redirect=click2load.html
+||pornhub.com/embed/$third-party,frame,redirect=click2load.html
+||qmerce.com/assets/$third-party,frame,redirect=click2load.html
+||quizlet.com/$third-party,frame,redirect=click2load.html
+||reddit.com/mediaembed/$third-party,frame,redirect=click2load.html
+||rumble.com/embed^$third-party,frame,redirect=click2load.html
+||rutube.ru/play/embed/$third-party,frame,redirect=click2load.html
+||s3.amazonaws.com/embed.animoto.com/$third-party,frame,redirect=click2load.html
+||s9e.github.io/iframe/$third-party,frame,redirect=click2load.html
+||safe.txmblr.com^$third-party,frame,redirect=click2load.html
+||scribd.com/embeds/$third-party,frame,redirect=click2load.html
+||slideshare.net/slideshow/embed_code/$third-party,frame,redirect=click2load.html
+||soundcloud.com/widgets/$third-party,frame,redirect=click2load.html
+||static.vidgyor.com/player/$third-party,frame,redirect=click2load.html
+||stay22.com/embed/$third-party,frame,redirect=click2load.html
+||strava.com/embed^$third-party,frame,redirect=click2load.html
+||substack.com/embed^$third-party,frame,redirect=click2load.html
+||threads.net/@*/post/^$third-party,frame,redirect=click2load.html
+||traderjoexyz.com/$third-party,frame,redirect=click2load.html
+||trinitymedia.ai/player/trinity-player.php*$third-party,frame,redirect=click2load.html
+||truthsocial.com^$third-party,frame,redirect=click2load.html
+||twitch.tv^$third-party,frame,redirect=click2load.html,domain=~thebluealliance.com
+||twitter.com/i/embed^$third-party,frame,redirect=click2load.html
+||view.genial.ly$third-party,frame,redirect=click2load.html
+||vimeo.com/event/$third-party,frame,redirect=click2load.html,domain=~bing.com|~ebooks.heart.org|~google.com|~duckduckgo.com|~video.search.yahoo.com
+||vk.com/video_ext$third-party,frame,redirect=click2load.html
+||vk.ru/video_ext$third-party,frame,redirect=click2load.html
+||volume.vox-cdn.com/embed/$third-party,frame,redirect=click2load.html
+||w.soundcloud.com/player/$third-party,frame,redirect=click2load.html
+||w.soundcloud.com/player/$third-party,frame,redirect=click2load.html,domain=~listenbrainz.org
+||www.google.com/maps/embed*$third-party,frame,redirect=click2load.html
+||x.com/i/embed^$third-party,frame,redirect=click2load.html
+||xhamster.com/embed/$third-party,frame,redirect=click2load.html
+||yandex.ru/video/*$third-party,frame,redirect=click2load.html
+||youtube.com^$third-party,frame,redirect=click2load.html,domain=~bing.com|~chatreplay.stream|~google.com|~duckduckgo.com|~listenbrainz.org|~video.search.yahoo.com|~w2g.tv|~thebluealliance.com|~theguardian.com|~songsterr.com
+||youtube-nocookie.com/embed^$third-party,frame,redirect=click2load.html,domain=~bing.com|~google.com|~duckduckgo.com|~listenbrainz.org|~muitube.com|~video.search.yahoo.com
+!===============================================================
+||allfont.net^$font,third-party
+||assets.rivian.com^$font,third-party
+||at.alicdn.com^$font,third-party
+||bunnyfonts.b-cdn.net^$font,third-party
+||cdn.linearicons.com^$font,third-party
+||cloud.webtype.com^$font,third-party
+||clyde-fonts.s3.amazonaws.com^$font,third-party
+||code.ionicframework.com^$font,third-party
+||comm-files-universityofconn.netdna-ssl.com^$font,third-party
+||coolfontsapi.b-cdn.net^$font,third-party
+||d1d5duwb3jk17d.cloudfront.net^$font,third-party
+||d1t6urij26il7f.cloudfront.net^$font,third-party
+||d25purrcgqtc5w.cloudfront.net^$font,third-party
+||d26t7ex48mr4bn.cloudfront.net^$font,third-party
+||d31iqi82ivd0ac.cloudfront.net^$font,third-party
+||d3498ple9xfqkw.cloudfront.net^$font,third-party
+||d3gur3gjo809sk.cloudfront.net^$font,third-party
+||d3s44e87wooplq.cloudfront.net^$font,third-party
+||drh-fonts.img.digitalrivercontent.net^$font,third-party
+||edgefonts.net^$font,third-party
+||encore.scdn.co^$font,third-party
+||f.kinja-static.com^$font,third-party
+||font.im^$font,third-party
+||font-public.canva.com^$font,third-party
+||font.realtype.jp^$font,third-party
+||fontawesome.com^$font,third-party
+||fontastic.me^$font,third-party
+||fontcdn.ir^$font,third-party
+||fontface.me^$font,third-party
+||fonticons.com^$font,third-party
+||fontify.nitroapps.co^$font,third-party
+||fontlibrary.org^$font,third-party
+||fontplus.aem.kao.com^$font,third-party
+||fontplus.dev^$font,third-party
+||fontplus.jp^$font,third-party
+||fontshare.com^$font,third-party
+||fontstatic.com^$font,third-party
+||fontstorage.com^$font,third-party
+||fonts.65twenty.com^$font,third-party
+||fonts.acer.com^$font,third-party
+||fonts.adobe.com^$font,third-party
+||fonts-api.wp.com^$font,third-party
+||fonts.autodesk.com^$font,third-party
+||fonts.blackbookinformation.com^$font,third-party
+||fonts.bunny.net^$font,third-party
+||fonts.cb-intl.tech^$font,third-party
+||fonts.channel4.com^$font,third-party
+||fonts.com^$font,third-party
+||fonts.coollabs.io^$font,third-party
+||fonts.cummins.com^$font,third-party
+||fonts.cursecdn.com^$font,third-party
+||fonts.dzone.com^$font,third-party
+||fonts.ea.com^$font,third-party
+||fonts.evitecdn.com^$font,third-party
+||fonts.fandango.com^$font,third-party
+||fonts.foxsports.com^$font,third-party
+||fonts.fubo.tv^$font,third-party
+||fonts.garmin.com^$font,third-party
+||fonts.hamburg.de^$font,third-party
+||fonts.intercomcdn.com^$font,third-party
+||fonts.iu.edu^$font,third-party
+||fonts.jimstatic.com^$font,third-party
+||fonts.laterpay.net^$font,third-party
+||fonts.logoscdn.com^$font,third-party
+||fonts.loli.net^$font,third-party
+||fonts.macpaw.com^$font,third-party
+||fonts.mailerlite.com^$font,third-party
+||fonts.motorcar.com^$font,third-party
+||fonts.mtx.com^$font,third-party
+||fonts.mybet.com^$font,third-party
+||fonts.nccdn.net^$font,third-party
+||fonts.net^$font,third-party
+||fonts.ngeo.com^$font,third-party
+||fonts.nymag.com^$font,third-party
+||fonts.podia.com^$font,third-party
+||fonts.qmusic.be^$font,third-party
+||fonts.qualifio.com^$font,third-party
+||fonts.r7.com^$font,third-party
+||fonts.ralphlauren.com^$font,third-party
+||fonts.rogersdigitalmedia.com^$font,third-party
+||fonts_rysvarm.storage.googleapis.com^$font,third-party
+||fonts.sage.com^$font,third-party
+||fonts.shopify.com^$font,third-party
+||fonts.shopifycdn.com^$font,third-party
+||fonts.shopltk.com^$font,third-party
+||fonts.sidearmsports.com^$font,third-party
+||fonts.sitebuilderhost.net^$font,third-party
+||fonts.smdg.ca^$font,third-party
+||fonts.softr-files.com^$font,third-party
+||fonts.sony.net^$font,third-party
+||fonts.soundestlink.com^$font,third-party
+||fonts.staticworld.net^$font,third-party
+||fonts.svc.ui.com^$font,third-party
+||fonts.tildacdn.com^$font,third-party
+||fonts.twitter.com^$font,third-party
+||fonts.ub-assets.com^$font,third-party
+||fonts.voxmedia.com^$font,third-party
+||fonts.walmart.com^$font,third-party
+||fonts.wpcdn.pl^$font,third-party
+||fonts.wp.com^$font,third-party
+||fonts.wsj.net^$font,third-party
+||fonts.w.tools^$font,third-party
+||fonts.xidraslbs.com^$font,third-party
+||fonts.xz.style^$font,third-party
+||fonts.ymcart.com^$font,third-party
+||fonts.zapier.com^$font,third-party
+||fonts.zohostatic.com^$font,third-party
+||fonts.zohowebstatic.com^$font,third-party
+||fonts.zumst.com^$font,third-party
+||fortawesome.com^$font,third-party
+||g1.nyt.com^$font,third-party
+||gel.files.bbci.co.uk^$font,third-party
+||gfonts.jwwb.nl^$font,third-party
+||hpefonts.s3.amazonaws.com^$font,third-party
+||iconmonstr.com^$font,third-party
+||ionicframework.com^$font,third-party
+||i.piano.io^$font,third-party
+||linearicons.com^$font,third-party
+||media.tdameritrade.com^$font,third-party
+||minted-fonts.mintedcdn.net^$font,third-party
+||mojidepa.com^$font,third-party
+||myfontastic.com^$font,third-party
+||nimblefonts.nimbledeals.com^$font,third-party
+||onlinewebfonts.com^$font,third-party
+||pls.webtype.com^$font,third-party
+||prod-cdn-library-abblibrary-ebgjc7dxe6ghgfem.a01.azurefd.net^$font,third-party
+||pstatic09.mgo-images.com^$font,third-party
+||rbds-static.redbull.com^$font,third-party
+||realtype.jp^$font,third-party
+||rockomni.com^$font,third-party
+||square-fonts-production-f.squarecdn.com^$font,third-party
+||static-web-assets.gnl-common.bbcverticals.com^$font,third-party
+||static-webfonts.myfonts.com^$font,third-party
+||thefontzone.com^$font,third-party
+||typeface.nytimes.com^$font,third-party
+||typekit.com^$font,third-party
+||typekit.net^$font,third-party
+||typography.doordash.com^$font,third-party
+||typotheque.com^$font,third-party
+||use.typekit.net^$font,third-party
+||webfont.honda.co.jp^$font,third-party
+||webfonts.creativecloud.com^$font,third-party
+||webfonts.ru^$font,third-party
+||webfonts.xserver.jp^$font,third-party
+||webfonts.zohostatic.com^$font,third-party
+||webfonts.zohowebstatic.com^$font,third-party
+||webtype.com^$font,third-party
+||www-tc.pbs.org^$font,third-party
+||zapier-fonts-production.s3.amazonaws.com^$font,third-party
+!===============================================================
+imdb.com##section[data-testid="Episodes"]
+imdb.com##div[data-testid="hero-subnav-bar-left-block"]:style(display: flex !important;)
+imdb.com###rvi-div
+imdb.com##.recently-viewed
+imdb.com##section[data-testid="RecentlyViewed"]
+imdb.com##section[data-testid="UserLists"]
+imdb.com##section[data-testid="MoreToExplore"]
+imdb.com##.ipc-title--section-title:has-text(/More to explore|User lists|Editorial lists/i)
+imdb.com##.ipc-page-section:has-text(/More to explore|User lists|Editorial lists/i)
+imdb.com###content-2-wide:not([class]) #sidebar > div:not(.list-activity-widget)
+imdb.com##.ehSCie
+imdb.com##.gbsbQW
+imdb.com##.ipc-metadata-list li[data-testid="title-details-companycredits"]
+imdb.com##.ipc-page-content-container--full > .ipc-page-content-container--center > div.ipc-page-grid:has(div#featured-today, iframe, section.more-to-watch, div#imdb-originals, #editors-picks, #born-today, #top-news)
+imdb.com##.ipc-page-content-container--full > .ipc-page-content-container--center > div.ipc-page-grid:not(.page-grid)
+imdb.com##.ipc-page-content-container--full > .ipc-page-content-container--center > div:has(#in-theaters, #top-box-office, #coming-soon-movie)
+imdb.com##.ipc-page-content-container--full > .ipc-page-content-container--center div[data-testid="whatToWatch_title"]
+imdb.com##.ipc-page-grid.ipc-page-grid--bias-left:has(.jFAAHq)
+imdb.com##.navlinkcat__listContainerInner > ul > a:has-text(/India Movie Spotlight|Movie News|Showtimes & Tickets|on TV & Streaming|TV News/i)
+imdb.com##.results-section-exact-match-btn
+imdb.com##.sc-a2dd587f-0.cXRfLx
+imdb.com##div.lister-item-content > div.wtw-option-standalone
+imdb.com##div.lister-item-content > p:has(a[href*="https://www.imdb.com/name/"])
+imdb.com##div.navlinkcat:has(input[data-category-id="video"], #nav-link-categories-awards, #nav-link-categories-celebs, #nav-link-categories-comm)
+imdb.com##div:has( > label[aria-label="Toggle language selector"])
+imdb.com##div:has( > section[data-testid="more-results-section"], > section[data-testid="advanced-search-section"])
+imdb.com##div[data-testid="hero-subnav-bar-right-block"]
+imdb.com##footer.imdb-footer
+imdb.com##li:has(#ProUpsellLink)
+imdb.com##nav#imdbHeader .navbar__imdbpro
+imdb.com##section:has( > div > div[data-testid="top-picks--title"])
+imdb.com##section[cel_widget_id="StaticFeature_Awards"]
+imdb.com##section[cel_widget_id="StaticFeature_FAQ"]
+imdb.com##section[data-testid="BoxOffice"]
+imdb.com##section[data-testid="DidYouKnow"]
+imdb.com##section[data-testid="MoreLikeThis"] div:has( > a[aria-label="More information"])
+imdb.com##section[data-testid="News"]
+imdb.com##section[data-testid="Storyline"]
+imdb.com##section[data-testid="chart-layout-sidebar"] > div[class]
+imdb.com##section[data-testid="chart-layout-sidebar"] > div[data-testid]
+imdb.com##section[data-testid="contribution"]
+imdb.com##section[data-testid="title-cast"] > ul
+imdb.com##section[data-testid="videos-section"]
+imdb.com##ul[data-testid="reviewContent-all-reviews"]
+m.imdb.com##.bkRdrN
+m.imdb.com##.iCWOBC
+m.imdb.com##a[aria-label="Use app"]
+m.imdb.com##a[href*="https://pro.imdb"]
+m.imdb.com##label[aria-label="language-select"]
+imdb.com##section[data-testid="TechSpecs"]
+imdb.com##h2:has-text("Related interests"):upward(section)
+imdb.com##h3:has-text("Related interests"):upward(section)
+imdb.com##div[class*="ipc-rating-prompt__container"]
+!imdb.com##section[data-testid="UserReviews"]
+!===============================================================
+youtube.com##ytd-rich-grid-renderer:style(--ytd-rich-grid-items-per-row: 4 !important; --ytd-rich-grid-posts-per-row: 4 !important;)
+youtube.com##ytd-rich-grid-row:style(display: contents !important;)
+youtube.com###contents.ytd-rich-grid-row:style(display: contents !important;)
+youtube.com##ytd-rich-section-renderer:style(display: none !important;)
+youtube.com#?#yt-lockup-view-model.ytd-item-section-renderer:has-text(Auto-dubbed)
+youtube.com#?#ytd-rich-item-renderer.ytd-rich-grid-renderer.style-scope:has-text(Auto-dubbed)
+youtube.com##ytd-guide-entry-renderer:has(a[title="Shorts"])
+youtube.com##ytd-guide-entry-renderer:has(a[title="Explore"])
+youtube.com##ytd-mini-guide-entry-renderer:has(a[title="Shorts"])
+youtube.com##ytd-mini-guide-entry-renderer:has(a[title="Explore"])
+m.youtube.com##ytm-banner-promo-renderer
+m.youtube.com##ytm-promoted-sparkles-web-renderer
+m.youtube.com##ytm-upsell-dialog-renderer
+m.youtube.com##ytm-ypc-offer-module-renderer
+youtube.com###clarify-box
+youtube.com###donation-shelf
+youtube.com##ytd-banner-promo-renderer
+youtube.com##ytd-primetime-promo-renderer
+youtube.com##ytd-ypc-offer-module-renderer
+youtube.com###offer-module:has-text(Watch on YouTube)
+youtube.com##.ytp-impression-link
+youtube.com##.ytp-upgrade-button
+youtube.com##.ytp-info-panel-preview:has-text(is funded in whole)
+youtube.com##ytd-feed-nudge-renderer:has-text(/Looking for something different|recommendations/i)
+||youtube.com/youtubei/v1/updated_metadata
+www.youtube.com##ytd-watch-metadata yt-button-view-model:has(button[aria-label*="Ask"])
+www.youtube.com##ytd-watch-metadata yt-button-view-model:has-text(/Ask/i)
+www.youtube.com##[has-video-summary]
+youtube.com##yt-lockup-view-model:has-text(Members only)
+youtube.com##ytd-compact-video-renderer:has(.badge-style-type-members-only, [aria-label*="Members"])
+youtube.com##ytd-rich-item-renderer:has(.badge-style-type-members-only, [aria-label*="Members only"], [aria-label*="Members first"])
+youtube.com##.ytp-quality-menu .ytp-menuitem:has(.ytp-premium-label, :has-text(/Premium|Enhanced/))
+www.youtube.com##div.ytp-panel-menu > div.ytp-menuitem .ytp-premium-label:has-text(/^Super[- ]/):upward(.ytp-menuitem)
+youtube.com##ytd-radio-renderer
+youtube.com##ytd-compact-radio-renderer
+youtube.com##ytd-compact-playlist-renderer
+youtube.com##ytd-playlist-renderer
+youtube.com##ytd-rich-item-renderer:has([href*="start_radio=1"])
+youtube.com##ytd-search yt-lockup-view-model:has([href*="start_radio=1"])
+youtube.com##ytd-shelf-renderer:has-text(/Mixes|Playlists/i)
+youtube.com##.media-item-thumbnail-container[aria-hidden][href^="/shorts/"]
+youtube.com##.ytGridShelfViewModelHost:has-text(Shorts)
+youtube.com##.ytd-rich-shelf-renderer:has-text(Shorts)
+youtube.com##ytd-reel-shelf-renderer:has(a[href^="/shorts/"])
+youtube.com##ytd-rich-section-renderer:has(a[href^="/shorts/"])
+youtube.com##ytd-rich-shelf-renderer:has(#title-text:has-text(Shorts))
+youtube.com##ytm-media-item:has(a[href^="/shorts/"])
+youtube.com##ytm-reel-shelf-renderer
+youtube.com##ytd-post-renderer
+m.youtube.com##ytm-post-renderer
+youtube.com##ytd-shelf-renderer:has([aria-label*="Latest posts from"])
+youtube.com##ytd-rich-item-renderer:has([aria-label*="Latest posts from"])
+m.youtube.com##a[href^="/hashtag/"]
+m.youtube.com##ytm-video-description-music-section-renderer
+youtube.com###description #info a[href^="/hashtag/"]
+youtube.com##ytd-watch-metadata #description #items:has(.ytd-video-description-music-section-renderer)
+youtube.com##ytd-horizontal-card-list-renderer:has-text(/People also search for|Searches related to/)
+youtube.com##ytd-shelf-renderer:has-text(/For you|People also watched|Breaking news|COVID|Featured|Learn with YouTube|Ready to vote/i)
+youtube.com##ytd-emergency-onebox-renderer
+www.youtube.com##ytd-menu-service-item-download-renderer
+www.youtube.com##ytd-watch-metadata ytd-button-renderer:has([aria-label^="Download"])
+www.youtube.com##ytd-button-renderer:has(button[aria-label^="Clip"], button[aria-label^="Give thanks"])
+www.youtube.com##yt-button-view-model:has(button[aria-label^="Clip"], button[aria-label^="Give thanks"])
+www.youtube.com##ytd-menu-service-item-renderer:has(path[d^="M8 7c0 .55-.45 1-1 1s-1-.45-1-1 .45-1 1-1 1 .45 1 1zm7-1c-1.1 0-2 .9-2 2 0 .54.22 1.03.58 1.38L10.41 12l3.17 2.62c-.36.35-.58.84-.58 1.38 0 1.1.9 2 2 2s2-.9 2-2c0-.54-.22-1.03-.58-1.38L19.59 12l-3.17-2.62c.36-.35.58-.84.58-1.38 0-1.1-.9-2-2-2z"])
+www.youtube.com##button.ytp-size-button
+www.youtube.com##.ytp-button.branding-img-container
+www.youtube.com##.ytp-suggested-action-badge-expanded
+www.youtube.com##div[skip-key-interaction]
+www.youtube.com##yt-thumbnail-hover-overlay-toggle-actions-view-model
+www.youtube.com###chat-container
+www.youtube.com###panels-full-bleed-container
+www.youtube.com##ytd-watch-flexy[live-chat-present-and-expanded] #columns:style(padding-right: 0 !important;)
+youtube.com##.ytp-ce-element
+youtube.com##.ytp-ce-element-show
+youtube.com##div[ytSurveyIconsHeader]
+www.youtube.com##:is(yt-chip-cloud-chip-renderer, yt-filter-chip-renderer, button, [role="tab"]):has-text(/^Members only$/i)
+www.youtube.com##:is(yt-chip-cloud-chip-renderer, yt-filter-chip-renderer, div[class*="Chip"], button):has(> :has-text(/^Members only$/i)):not(:has-text(/Public/i))
+youtube.com##ytd-rich-grid-renderer:style(--ytd-rich-grid-items-per-row: 4 !important; --ytd-rich-grid-posts-per-row: 4 !important;)
+youtube.com##.inline-metadata-item.ytd-video-meta-block:style(display: inline-block !important; white-space: wrap !important;)
+youtube.com###ticker.ytd-masthead:style(display: none!important;)
+youtube.com##+js(adjust-setTimeout, [native code], 17000, 0.001)!youtube.com###ticker.ytd-masthead:style(display: none!important;)
+youtube.com##+js(adjust-setTimeout, [native code], 17000, 0.001)!youtube.com##.inline-metadata-item.ytd-video-meta-block:style(display: inline-block !important; white-space: nowrap !important;)
+youtube.com###ticker.ytd-masthead:style(display: none!important;)
+www.youtube.com###masthead #end #buttons > ytd-button-renderer:has(button[aria-label="Create"])
+www.youtube.com###voice-search-button
+!===============================================================
+.css.map^
+.js.map^
+/cnPlay.js^$script
+/crm/site_button/loader_*.js^$script
+/install-sw.amp.html^
+/jquery.smartwebbanner.min.js^$script
+/news_widget.js^$script
+/swfobject.js^$script
+||news.google.com/swg/js/v1/swg.js^$script
+||workerz1.com^
+||zworker11.me^
+!
+!
+!#include Phantom-List.txt
+!#include ZeroLock.txt
+
+
