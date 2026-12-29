@@ -16814,12 +16814,11 @@ zdnet.com#@#.share-bar-wrapper
 @@||twitch.tv^$generichide
 @@||vidcloud.co^$generichide
 /wrapperMessagingWithoutDetection.js$script,domain=the-sun.com|thescottishsun.co.uk|thesun.co.uk|thesun.ie
+!
 ! ====================================================================
-! Start of YouTube Relaxed Layout ~ RiMoN
+! YouTube Relaxed Layout Overrides (Cleaned & Finalized)
 ! ====================================================================
-! ====================================================================
-! YouTube Relaxed Layout Overrides (Updated & Finalized)
-! ====================================================================
+!
 ! --- www.youtube.com ---
 youtube.com###masthead-container:style(transition: none !important; transform: none !important;)
 youtube.com###header.ytd-c4-tabbed-header-renderer:style(position: relative !important; left: auto !important; transform: none !important;)
@@ -16828,9 +16827,6 @@ youtube.com##ytd-playlist-header-renderer:style(position: relative !important; l
 youtube.com##.page-header-sidebar:style(position: relative !important; left: auto !important;)
 youtube.com##ytd-settings-sidebar-renderer:style(position: relative !important;)
 youtube.com##ytd-two-column-browse-results-renderer[page-subtype="history"] #secondary.ytd-two-column-browse-results-renderer:style(position: relative !important;)
-youtube.com##ytd-mini-guide-renderer.ytd-app:style(position: relative !important;)
-youtube.com##app-drawer[opened=""][persistent=""]:style(position: relative !important;)
-youtube.com##tp-yt-app-drawer:style(position: relative !important; bottom: auto !important;)
 
 ! --- m.youtube.com ---
 m.youtube.com###filter-chip-bar:style(position: sticky !important; top: auto !important;)
@@ -16846,6 +16842,3 @@ music.youtube.com###primary:style(position: relative !important; top: auto !impo
 studio.youtube.com##ytcp-feature-discovery-callout:style(position: relative !important;)
 studio.youtube.com###main:style(overflow: auto !important;)
 studio.youtube.com##.nav-and-main-content:style(overflow: auto !important;)
-! ====================================================================
-! End of YouTube Relaxed Layout ~ RiMoN
-! ====================================================================
