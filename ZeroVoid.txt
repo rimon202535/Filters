@@ -4751,6 +4751,7 @@ goodreads.com##+js(remove-class, Header__siteHeaderBanner, header.Header__siteHe
 goodreads.com##.SiteHeaderBanner:style(display: none !important;)
 google.com##+js(set-local-storage-item, mapslitepromosdismissed, 1)
 google.com###taw > div > [data-ved]
+google.com###slim_appbar
 google.com###topstuff > .vt6azd.Ww4FFb > .SRfaKe
 gorenje.com##.blurry-background
 gosexpod.com##+js(abort-on-property-read, document.dispatchEvent)
@@ -6215,6 +6216,7 @@ google.*##[data-text-ad="1"]
 google.*##+js(remove-attr, data-jsarwt, #rcnt [data-ved] a)
 google.*##+js(trusted-set-cookie, SOCS, CAISNQgQEitib3FfaWRlbnRpdHlmcm9udGVuZHVpc2VydmVyXzIwMjQwNTE0LjA2X3AwGgJmaSADGgYIgOu0sgY, 1year)
 google.*###tvcap
+google.*##.Ws2DOe
 hdeuropix.*##.is-visible.popup
 hdeuropix.*##+js(abort-on-property-read, AaDetector)
 hdeuropix.*##+js(abort-on-property-read, LieDetector)
@@ -6808,11 +6810,10 @@ symplr-analytics-
 @@||v2.cutcaptcha.net^
 !============================================
 !
-upfilesgo.com##+js(abort-current-script, showAdblockerModal)
-upfilesgo.com##+js(adjust-setInterval, secondsleft, *, 0.02)
-upfilesgo.com##+js(trusted-set-local-storage-item, adblockNotice, '{"dismissed":true,"impressionCount":1}')
 upfilesgo.com##+js(acs, eval, ignielAdBlock)
 upfilesgo.com##+js(abort-current-script, adver)
+upfilesgo.*##+js(prevent-addEventListener, click, popMagic)
+upfilesgo.*##+js(set-constant, launchAds, noopFunc)
 upfilesgo.com##+js(set, isAdEnabled, true)
 upfilesgo.com##+js(set, hasAdBlocker, false)
 ! Fix YouTube delay on Firefox
